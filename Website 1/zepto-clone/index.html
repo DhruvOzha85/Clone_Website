@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>zepto - Groceries in Minutes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="top-header">
+                <div class="logo">
+                    <span class="logo-text">zepto</span>
+                    <div class="badge">CITIZEN SAVER</div>
+                </div>
+                
+                <div class="location">
+                    <span>Select Location</span>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2"/></svg>
+                </div>
+
+                <div class="search-bar">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="#666" stroke-width="2"/><path d="M20 20l-3-3" stroke="#666" stroke-width="2"/></svg>
+                    <input type="text" placeholder="Search for products...">
+                </div>
+
+                <div class="user-actions">
+                    <div class="action-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2" stroke="currentColor" stroke-width="2"/></svg>
+                        <span>Login</span>
+                    </div>
+                    <div class="action-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 2L7 8H21L19 2H9z" stroke="currentColor" stroke-width="2"/><circle cx="9" cy="20" r="2" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="20" r="2" stroke="currentColor" stroke-width="2"/><path d="M7 8l1 12h12" stroke="currentColor" stroke-width="2"/></svg>
+                        <span>Cart</span>
+                    </div>
+                </div>
+
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+            <nav class="main-nav">
+                <a href="index.html" class="nav-item active">
+                    <span class="nav-icon">🏪</span>
+                    <span>All</span>
+                </a>
+                <a href="products.html" class="nav-item">
+                    <span class="nav-icon">☕</span>
+                    <span>Cafe</span>
+                </a>
+                <a href="products.html" class="nav-item">
+                    <span class="nav-icon">🏠</span>
+                    <span>Home</span>
+                </a>
+                <a href="products.html" class="nav-item">
+                    <span class="nav-icon">🧸</span>
+                    <span>Toys</span>
+                </a>
+                <a href="products.html" class="nav-item">
+                    <span class="nav-icon">🥬</span>
+                    <span>Fresh</span>
+                </a>
+                <a href="categories.html" class="nav-item">
+                    <span class="nav-icon">📱</span>
+                    <span>Electronics</span>
+                </a>
+                <a href="categories.html" class="nav-item">
+                    <span class="nav-icon">📱</span>
+                    <span>Mobiles</span>
+                </a>
+                <a href="categories.html" class="nav-item">
+                    <span class="nav-icon">💄</span>
+                    <span>Beauty</span>
+                </a>
+                <a href="categories.html" class="nav-item">
+                    <span class="nav-icon">👗</span>
+                    <span>Fashion</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="#666" stroke-width="2"/><path d="M20 20l-3-3" stroke="#666" stroke-width="2"/></svg>
+            <input type="text" placeholder="Search for products...">
+        </div>
+        <nav class="mobile-nav">
+            <a href="index.html">All</a>
+            <a href="products.html">Cafe</a>
+            <a href="products.html">Home</a>
+            <a href="products.html">Fresh</a>
+            <a href="categories.html">Electronics</a>
+            <a href="categories.html">Beauty</a>
+            <a href="about.html">About</a>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Explore Section -->
+        <section class="explore-section">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-tag">MORE TO LOVE</p>
+                    <h2 class="section-title">Explore more &<br>uncover hidden gems</h2>
+                </div>
+                <div class="category-circles">
+                    <a href="products.html" class="circle-item">
+                        <div class="circle-icon">📱</div>
+                        <p>Mobile<br>Accessories</p>
+                    </a>
+                    <a href="products.html" class="circle-item">
+                        <div class="circle-icon">🏠</div>
+                        <p>Home<br>Appliances</p>
+                    </a>
+                    <a href="products.html" class="circle-item">
+                        <div class="circle-icon">👓</div>
+                        <p>Eyewear &<br>More</p>
+                    </a>
+                    <a href="products.html" class="circle-item">
+                        <div class="circle-icon">🧩</div>
+                        <p>Blocks &<br>Puzzles</p>
+                    </a>
+                    <a href="products.html" class="circle-item">
+                        <div class="circle-icon">👜</div>
+                        <p>Bags &<br>Accessories</p>
+                    </a>
+                    <a href="products.html" class="circle-item">
+                        <div class="circle-icon">🎾</div>
+                        <p>Pet Treats &<br>Toys</p>
+                    </a>
+                    <a href="products.html" class="circle-item">
+                        <div class="circle-icon">🔊</div>
+                        <p>Speakers &<br>More</p>
+                    </a>
+                    <a href="products.html" class="circle-item">
+                        <div class="circle-icon">🔋</div>
+                        <p>Battery<br>Extensions</p>
+                    </a>
+                    <a href="products.html" class="circle-item">
+                        <div class="circle-icon">🎨</div>
+                        <p>Crafts &<br>Hobby</p>
+                    </a>
+                    <a href="products.html" class="circle-item">
+                        <div class="circle-icon">🍳</div>
+                        <p>Kitchen<br>Appliances</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Home Needs Section -->
+        <section class="products-section">
+            <div class="container">
+                <div class="section-flex-header">
+                    <h2 class="section-title">Get Your Home Needs</h2>
+                    <a href="products.html" class="see-all">See All ›</a>
+                </div>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image"></div>
+                        <div class="product-info">
+                            <div class="price-row">
+                                <span class="price">₹1019</span>
+                                <span class="old-price">₹2999</span>
+                            </div>
+                            <button class="add-btn">ADD</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image"></div>
+                        <div class="product-info">
+                            <div class="price-row">
+                                <span class="price">₹1499</span>
+                                <span class="old-price">₹2999</span>
+                            </div>
+                            <button class="add-btn">ADD</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image"></div>
+                        <div class="product-info">
+                            <div class="price-row">
+                                <span class="price">₹2949</span>
+                                <span class="old-price">₹5999</span>
+                            </div>
+                            <button class="add-btn">ADD</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image"></div>
+                        <div class="product-info">
+                            <div class="price-row">
+                                <span class="price">₹1999</span>
+                                <span class="old-price">₹4999</span>
+                            </div>
+                            <button class="add-btn">ADD</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image"></div>
+                        <div class="product-info">
+                            <div class="price-row">
+                                <span class="price">₹1799</span>
+                                <span class="old-price">₹4999</span>
+                            </div>
+                            <button class="add-btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Coffee Section -->
+        <section class="featured-section coffee-bg">
+            <div class="container">
+                <div class="featured-grid">
+                    <div class="featured-left">
+                        <p class="section-tag">COFFEE LOVERS</p>
+                        <h2 class="featured-title">Dive into the world of fresh brew</h2>
+                        <button class="more-btn">More Items ›</button>
+                    </div>
+                    <div class="featured-products">
+                        <div class="product-card-horizontal">
+                            <div class="product-image"></div>
+                            <div class="product-details">
+                                <div class="price-badge">₹99 <span class="strike">₹179</span> SAVE ₹80</div>
+                                <p class="product-name">Hazelnut Cappuccino</p>
+                                <p class="product-desc">100% Arabica</p>
+                                <div class="rating">★ 4 (5 Ok)</div>
+                                <button class="add-btn">ADD</button>
+                            </div>
+                        </div>
+                        <div class="product-card-horizontal">
+                            <div class="product-image"></div>
+                            <div class="product-details">
+                                <div class="price-badge">₹99 <span class="strike">₹149</span> SAVE ₹50</div>
+                                <p class="product-name">Hot Chocolate</p>
+                                <div class="rating">★ 4.2 (33.8k)</div>
+                                <button class="add-btn">ADD</button>
+                            </div>
+                        </div>
+                        <div class="product-card-horizontal">
+                            <div class="product-image"></div>
+                            <div class="product-details">
+                                <div class="price-badge">₹99 <span class="strike">₹169</span> SAVE ₹70</div>
+                                <p class="product-name">Cappuccino</p>
+                                <p class="product-desc">100% Arabica</p>
+                                <div class="rating">★ 4.6 (8.8k)</div>
+                                <button class="add-btn">ADD</button>
+                            </div>
+                        </div>
+                        <div class="product-card-horizontal">
+                            <div class="product-image"></div>
+                            <div class="product-details">
+                                <div class="price-badge">₹99 <span class="strike">₹149</span> SAVE ₹50</div>
+                                <p class="product-name">Hot Americano</p>
+                                <p class="product-desc">100% Arabica</p>
+                                <div class="rating">★ 4.1 (3.2k)</div>
+                                <button class="add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wholesome Menus -->
+        <section class="featured-section wholesome-bg">
+            <div class="container">
+                <div class="featured-grid">
+                    <div class="featured-left">
+                        <p class="section-tag">WHOLESOME MENUS</p>
+                        <h2 class="featured-title">Delight in every bite with these delicacies</h2>
+                        <button class="more-btn">More Items ›</button>
+                    </div>
+                    <div class="featured-products">
+                        <div class="product-card-horizontal">
+                            <div class="product-image"></div>
+                            <div class="product-details">
+                                <div class="price-badge">₹179 <span class="strike">₹199</span> SAVE ₹20</div>
+                                <p class="product-name">Chole Kulche</p>
+                                <p class="product-desc">Serves 1</p>
+                                <div class="rating">★ 4.3 (44.7k)</div>
+                                <button class="add-btn">ADD</button>
+                            </div>
+                        </div>
+                        <div class="product-card-horizontal">
+                            <div class="product-image"></div>
+                            <div class="product-details">
+                                <div class="price-badge">₹179 <span class="strike">₹199</span> SAVE ₹20</div>
+                                <p class="product-name">Dal Makhani & Rice</p>
+                                <div class="rating">★ 4.1 (71k)</div>
+                                <button class="add-btn">ADD</button>
+                            </div>
+                        </div>
+                        <div class="product-card-horizontal">
+                            <div class="product-image"></div>
+                            <div class="product-details">
+                                <div class="price-badge">₹189 <span class="strike">₹209</span> SAVE ₹20</div>
+                                <p class="product-name">Chole & Rice</p>
+                                <div class="rating">★ 4.2 (8.7k)</div>
+                                <button class="add-btn">ADD</button>
+                            </div>
+                        </div>
+                        <div class="product-card-horizontal">
+                            <div class="product-image"></div>
+                            <div class="product-details">
+                                <div class="price-badge">₹149 <span class="strike">₹169</span> SAVE ₹20</div>
+                                <p class="product-name">Chole & Chapati</p>
+                                <div class="rating">★ 4.2 (40.2k)</div>
+                                <button class="add-btn">ADD</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- New In Store -->
+        <section class="products-section">
+            <div class="container">
+                <div class="section-flex-header">
+                    <h2 class="section-title">New In Store</h2>
+                    <a href="products.html" class="see-all">See All ›</a>
+                </div>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image"></div>
+                        <div class="product-info">
+                            <div class="price-row">
+                                <span class="price">₹183</span>
+                                <span class="old-price">₹295</span>
+                            </div>
+                            <button class="add-btn">ADD</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image"></div>
+                        <div class="product-info">
+                            <div class="price-row">
+                                <span class="price">₹57</span>
+                                <span class="old-price">₹75</span>
+                            </div>
+                            <button class="add-btn notify-btn">⏰ Notify</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image"></div>
+                        <div class="product-info">
+                            <div class="price-row">
+                                <span class="price">₹173</span>
+                                <span class="old-price">₹265</span>
+                            </div>
+                            <button class="add-btn">ADD</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image"></div>
+                        <div class="product-info">
+                            <div class="price-row">
+                                <span class="price">₹259</span>
+                                <span class="old-price">₹440</span>
+                            </div>
+                            <button class="add-btn">ADD</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image"></div>
+                        <div class="product-info">
+                            <div class="price-row">
+                                <span class="price">₹212</span>
+                                <span class="old-price">₹325</span>
+                            </div>
+                            <button class="add-btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Banner Sections -->
+        <section class="banner-section">
+            <div class="container">
+                <div class="banner paan-banner">
+                    <h2>Paan Corner</h2>
+                    <p>Get smoking accessories, fresheners & more in 10 mins<br>this monsoon with Zepto!</p>
+                    <button class="order-btn">Order Now</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="promo-section">
+            <div class="container">
+                <div class="promo-grid">
+                    <div class="promo-card super-sonic">
+                        <h3>Super Sonic</h3>
+                        <p>UP TO 80% OFF</p>
+                    </div>
+                    <div class="promo-card beauty-lit">
+                        <h3>Beauty LIT FEST</h3>
+                        <p>UP TO 60% OFF</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">zepto</div>
+                    <p>© Zepto Marketplace Private Limited</p>
+                    <p class="small-text">fssai lic no : 11224999000872</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="LinkedIn">💼</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">Home</a></li>
+                        <li><a href="#">Delivery Areas</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Customer Support</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Responsible Disclosure Policy</a></li>
+                        <li><a href="#">Sell on Zepto</a></li>
+                        <li><a href="#">Deliver with Zepto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Download App</h4>
+                    <div class="app-buttons">
+                        <a href="#" class="app-btn">
+                            <span>▶</span> Get it on play store
+                        </a>
+                        <a href="#" class="app-btn">
+                            <span>🍎</span> Get it on app store
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        hamburger.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
